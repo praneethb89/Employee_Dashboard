@@ -1,0 +1,18 @@
+# IDE files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Backend specific ignores
+/employee-dashboard-backend/target/
+/employee-dashboard-backend/pom.xml.bak
+/employee-dashboard-backend/.mvn/
+/employee-dashboard-backend/hs_err_pid*
+/employee-dashboard-backend/replay_pid*
+
+# Frontend specific ignores
+/employee-dashboard-frontend/node_modules/
+/employee-dashboard-frontend/dist/
+/employee-dashboard-frontend/.vscode/

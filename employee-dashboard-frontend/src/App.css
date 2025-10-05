@@ -1,0 +1,97 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* --- Add this to the end of your App.css file --- */
+
+/* --- Keyframe Animations for Smooth Entry --- */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Apply animations to the main content and cards */
+.main-content {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.summary-card, .chart-container, .table-container, .form-page-container {
+  animation: slideInUp 0.5s ease-out;
+}
+
+/* --- Enhanced Hover Effects --- */
+.sidebar-header:hover {
+  cursor: pointer;
+  background-color: #f9fafb; /* A subtle background on hover */
+}
+
+.sidebar-nav a:hover {
+  background-color: #f1f5f9;
+  transform: translateX(4px); /* Slight move to the right */
+}
+
+.add-button:hover, .btn-primary:hover, .btn-danger:hover {
+  transform: translateY(-2px); /* Lift the button slightly */
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.employee-table tbody tr:hover {
+  background-color: #f9fafb;
+  transform: scale(1.01); /* Slightly enlarge the row */
+  box-shadow: var(--shadow-md);
+}
